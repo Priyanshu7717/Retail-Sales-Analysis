@@ -1,0 +1,406 @@
+Order_ID,Order_Date,Customer_ID,City,Category,Product,Quantity,Unit_Price,Discount_Percent,Payment_Method,Order_Status,Sales_Channel,Delivery_Days
+ORD10001,21-05-2026,CUST1018,Muzaffarpur,Electronics,Headphones,1,2191.75,20,UPI,Returned,website,
+ORD10002,22-04-2026,CUST1078,Patna,Electronics,Headphones,1,1903.11,25,,delivered,,7.0
+ORD10003,23-05-2026,CUST1001,Darbhanga,Home,Water Bottle,4,518.88,10,Cash,Delivered,Mobile App,6.0
+ORD10004,14-07-2026,CUST1109,PATNA,Electronics,Headphones,1,2009.32,0,,Cancelled,,2.0
+ORD10005,10-10-2026,CUST1081,PATNA,Grocery,Rice 5kg,1,394.34,25,UPI,Delivered,Mobile App,5.0
+ORD10006,21-02-2026,CUST1059,PATNA,Electronics,Keyboard,2,741.57,10,Card,delivered,Store,2.0
+ORD10007,25-03-2026,CUST1035,Gaya,Home,Table Lamp,2,1326.92,0,Card,Delivered,Store,7.0
+ORD10008,19-04-2026,CUST1073,PATNA,Clothing,T-Shirt,5,452.0,15,Net Banking,delivered,website,3.0
+ORD10009,07-05-2026,CUST1069,Bhagalpur,Clothing,Jeans,3,2044.62,15,upi,Cancelled,Store,4.0
+ORD10010,16-02-2026,CUST1111,Muzaffarpur,Home,Water Bottle,3,191.7,5,,Cancelled,,2.0
+ORD10011,28-08-2026,CUST1071,Patna,Grocery,Biscuits,2,71.23,0,,Returned,Store,6.0
+ORD10012,11-08-2026,CUST1001,Bhagalpur,Electronics,Mouse,1,1463.45,5,upi,Delivered,Store,4.0
+ORD10013,24-03-2026,CUST1100,Patna,Home,Bedsheet,2,1478.1,15,UPI,Delivered,Store,5.0
+ORD10014,04-05-2026,CUST1011,Muzaffarpur,Home,Mixer,4,3981.25,0,upi,Delivered,Mobile App,
+ORD10015,28-09-2026,CUST1055,Gaya,Home,Bedsheet,4,2072.04,25,,Delivered,Store,7.0
+ORD10016,22-09-2026,CUST1032,Gaya,Clothing,Jacket,2,1224.09,0,upi,Returned,Mobile App,4.0
+ORD10017,31-01-2026,CUST1116,Patna,Electronics,Headphones,1,2649.09,0,upi,Delivered,Store,
+ORD10018,20-10-2026,CUST1032,Muz.,Home,Table Lamp,2,1511.25,5,UPI,Delivered,website,6.0
+ORD10019,28-08-2026,CUST1007,Muzaffarpur,Grocery,Biscuits,4,15.46,25,Cash,Delivered,Mobile App,4.0
+ORD10020,13-03-2026,CUST1036,Muz.,Home,Water Bottle,2,249.88,0,Net Banking,Returned,Website,1.0
+ORD10021,02-05-2026,CUST1063,Muz.,Electronics,Headphones,1,1034.37,15,UPI,Delivered,website,1.0
+ORD10022,21-08-2026,CUST1090,Muz.,Grocery,Tea Pack,1,178.82,10,Card,Delivered,,1.0
+ORD10023,26-01-2026,CUST1065,Darbhanga,Clothing,T-Shirt,2,304.04,20,UPI,Delivered,Website,2.0
+ORD10024,03-03-2026,CUST1073,Gaya,Home,Water Bottle,5,447.35,0,upi,Delivered,website,6.0
+ORD10025,10-06-2026,CUST1051,Darbhanga,Clothing,Jeans,1,1909.04,10,Net Banking,Delivered,Website,1.0
+ORD10026,07-02-2026,CUST1065,Bhagalpur,Grocery,Rice 5kg,2,283.11,10,UPI,Delivered,Store,5.0
+ORD10027,06-10-2026,CUST1079,Patna,Home,Water Bottle,3,500.72,20,Cash,delivered,Website,3.0
+ORD10028,24-02-2026,CUST1020,Bhagalpur,Clothing,T-Shirt,3,517.67,5,,Delivered,Mobile App,5.0
+ORD10029,27-01-2026,CUST1055,Bhagalpur,Grocery,Tea Pack,1,136.75,10,Card,delivered,Store,3.0
+ORD10030,15-10-2026,CUST1010,Darbhanga,Grocery,Biscuits,1,59.1,10,upi,Returned,Mobile App,7.0
+ORD10031,07-06-2026,CUST1120,Patna,Home,Mixer,1,4615.91,5,,Delivered,Website,
+ORD10032,02-05-2026,CUST1103,Darbhanga,Grocery,Cooking Oil,4,232.21,0,Card,delivered,Store,7.0
+ORD10033,23-03-2026,CUST1014, patna ,Home,Bedsheet,3,1969.9,15,Card,Delivered,website,6.0
+ORD10034,25-04-2026,CUST1025,,Clothing,Jeans,1,1290.87,0,Cash,Delivered,,7.0
+ORD10035,01-03-2026,CUST1034,Darbhanga,Clothing,T-Shirt,4,801.56,10,UPI,Delivered,,7.0
+ORD10036,12-08-2026,CUST1066,Muzaffarpur,Clothing,Shoes,2,2094.11,20,Card,Delivered,Website,7.0
+ORD10037,06-07-2026,CUST1086,PATNA,Electronics,Keyboard,2,1708.63,25,UPI,delivered,Store,5.0
+ORD10038,26-07-2026,CUST1071,Darbhanga,Grocery,Tea Pack,3,192.9,25,Net Banking,delivered,Mobile App,5.0
+ORD10039,05-06-2026,CUST1056,PATNA,Grocery,Rice 5kg,1,366.25,15,,Delivered,,
+ORD10040,26-05-2026,CUST1082,PATNA,Home,Mixer,2,,5,,Delivered,Mobile App,4.0
+ORD10041,24-01-2026,CUST1061,Muzaffarpur,Home,Mixer,1,2930.58,25,upi,Delivered,website,
+ORD10042,17-03-2026,CUST1001,Muzaffarpur,Grocery,Cooking Oil,3,216.76,5,Card,delivered,,
+ORD10043,04-03-2026,CUST1103,Muz.,Electronics,Keyboard,2,1801.91,20,upi,Delivered,website,7.0
+ORD10044,01-09-2026,CUST1097,Gaya,Grocery,Cooking Oil,2,225.98,10,upi,Cancelled,Mobile App,5.0
+ORD10045,27-05-2026,CUST1043,PATNA,Grocery,Rice 5kg,1,473.26,0,Card,Delivered,Mobile App,7.0
+ORD10046,02-02-2026,CUST1043,Muz.,Home,Table Lamp,2,923.66,5,Net Banking,Cancelled,,1.0
+ORD10047,04-01-2026,CUST1039, patna ,Grocery,Biscuits,5,86.81,15,upi,delivered,,4.0
+ORD10048,20-05-2026,CUST1004, patna ,Grocery,Cooking Oil,2,150.42,25,Net Banking,delivered,Mobile App,
+ORD10049,21-07-2026,CUST1085,Patna,Home,Mixer,2,1519.0,15,Card,Cancelled,Mobile App,1.0
+ORD10050,17-06-2026,CUST1042,PATNA,Clothing,Jacket,1,3664.3,15,Cash,Cancelled,Store,2.0
+ORD10051,04-10-2026,CUST1045,Gaya,Grocery,Rice 5kg,1,412.54,25,UPI,Delivered,Mobile App,4.0
+ORD10052,03-05-2026,CUST1086,Muzaffarpur,Electronics,Keyboard,1,1584.34,5,Net Banking,delivered,Store,6.0
+ORD10053,25-03-2026,CUST1014,Patna,Home,Mixer,5,4729.77,20,,Cancelled,website,4.0
+ORD10054,22-02-2026,CUST1039,Muzaffarpur,Electronics,Keyboard,3,2072.08,20,UPI,Delivered,,7.0
+ORD10055,17-09-2026,CUST1002, patna ,Clothing,T-Shirt,3,1031.21,0,Net Banking,Delivered,website,3.0
+ORD10056,25-09-2026,CUST1035,Muz.,Grocery,Cooking Oil,5,169.73,25,upi,Delivered,Store,4.0
+ORD10057,19-08-2026,CUST1060, patna ,Electronics,Mouse,1,637.32,15,Cash,Delivered,website,4.0
+ORD10058,24-06-2026,CUST1077,Bhagalpur,Clothing,Shoes,1,2622.95,20,Card,Delivered,Mobile App,7.0
+ORD10059,01-09-2026,CUST1063,Muz.,Grocery,Cooking Oil,3,218.94,0,,Delivered,website,4.0
+ORD10060,31-08-2026,CUST1045, patna ,Clothing,Shoes,2,3989.56,20,Cash,Delivered,website,5.0
+ORD10061,29-04-2026,CUST1025,PATNA,Clothing,Shoes,1,1270.62,20,,Delivered,Mobile App,4.0
+ORD10062,26-09-2026,CUST1013,Gaya,Grocery,Tea Pack,2,232.57,10,Card,Delivered,Website,3.0
+ORD10063,28-01-2026,CUST1090,Darbhanga,Clothing,T-Shirt,2,855.98,15,UPI,Delivered,,5.0
+ORD10064,14-08-2026,CUST1007,Bhagalpur,Grocery,Biscuits,1,94.7,15,UPI,Delivered,website,
+ORD10065,19-03-2026,CUST1073,Bhagalpur,Electronics,Headphones,1,712.95,5,UPI,Returned,website,4.0
+ORD10066,15-08-2026,CUST1076, patna ,Grocery,Biscuits,1,37.48,20,UPI,Returned,Website,4.0
+ORD10067,11-02-2026,CUST1023,Muzaffarpur,Home,Bedsheet,1,681.76,15,Net Banking,delivered,,
+ORD10068,29-04-2026,CUST1037,Muz.,Clothing,T-Shirt,1,317.62,5,Cash,delivered,,4.0
+ORD10069,06-10-2026,CUST1020,Bhagalpur,Grocery,Rice 5kg,1,456.66,0,UPI,Delivered,Store,5.0
+ORD10070,28-08-2026,CUST1090, patna ,Grocery,Rice 5kg,3,485.67,20,upi,Cancelled,website,2.0
+ORD10071,15-06-2026,CUST1004,Muzaffarpur,Electronics,Speaker,2,1455.45,25,upi,Returned,Website,5.0
+ORD10072,29-08-2026,CUST1057,Bhagalpur,Electronics,Keyboard,2,781.13,20,Net Banking,delivered,website,2.0
+ORD10073,29-07-2026,CUST1086,Muzaffarpur,Grocery,Tea Pack,1,445.94,10,Net Banking,delivered,website,5.0
+ORD10074,21-08-2026,CUST1033,PATNA,Grocery,Rice 5kg,1,278.98,15,upi,Delivered,,
+ORD10075,07-04-2026,CUST1080,Muz.,Grocery,Rice 5kg,2,406.35,0,Card,Delivered,,3.0
+ORD10076,06-09-2026,CUST1081,Gaya,Clothing,Jacket,1,3484.24,10,upi,Delivered,,7.0
+ORD10077,28-02-2026,CUST1016,Darbhanga,Electronics,Keyboard,2,1446.59,25,Cash,Returned,Store,7.0
+ORD10078,05-05-2026,CUST1019, patna ,Grocery,Biscuits,2,27.15,20,upi,delivered,Mobile App,2.0
+ORD10079,24-06-2026,CUST1065,Bhagalpur,Clothing,Jacket,5,3871.92,10,,Delivered,,
+ORD10080,03-10-2026,CUST1043, patna ,Home,Water Bottle,2,373.21,10,Card,delivered,Mobile App,7.0
+ORD10081,23-01-2026,CUST1061, patna ,Home,Water Bottle,1,331.65,25,,Delivered,website,1.0
+ORD10082,21-02-2026,CUST1057,Muzaffarpur,Home,Bedsheet,4,1346.71,15,UPI,delivered,Mobile App,7.0
+ORD10083,29-08-2026,CUST1034,PATNA,Home,Mixer,3,3568.39,15,,Delivered,Store,7.0
+ORD10084,05-10-2026,CUST1009,Gaya,Clothing,Jacket,1,3209.06,10,Card,delivered,Website,7.0
+ORD10085,16-08-2026,CUST1039,,Electronics,Headphones,1,614.98,0,Cash,Delivered,Store,7.0
+ORD10086,29-09-2026,CUST1088,Darbhanga,Home,Table Lamp,2,554.98,0,upi,Cancelled,,4.0
+ORD10087,29-04-2026,CUST1033,Muz.,Grocery,Cooking Oil,2,138.3,0,,Delivered,,3.0
+ORD10088,26-06-2026,CUST1039, patna ,Electronics,Speaker,0,2978.03,15,Cash,Delivered,website,
+ORD10089,15-07-2026,CUST1074,Bhagalpur,Electronics,Keyboard,2,2484.65,10,UPI,delivered,website,5.0
+ORD10090,12-09-2026,CUST1116,Bhagalpur,Electronics,Headphones,4,2439.35,5,upi,Delivered,Mobile App,4.0
+ORD10091,19-02-2026,CUST1083,Patna,Clothing,Jeans,4,1256.08,15,,Returned,Store,3.0
+ORD10092,17-06-2026,CUST1023,Gaya,Electronics,Mouse,3,371.81,20,Cash,Returned,,5.0
+ORD10093,04-09-2026,CUST1038,PATNA,Home,Bedsheet,5,1847.62,15,UPI,Delivered,Mobile App,7.0
+ORD10094,22-07-2026,CUST1069,,Clothing,T-Shirt,1,682.05,25,,delivered,Store,7.0
+ORD10095,30-04-2026,CUST1080,PATNA,Clothing,T-Shirt,2,1119.49,5,,Delivered,website,5.0
+ORD10096,13-03-2026,CUST1005,Bhagalpur,Grocery,Rice 5kg,1,498.98,0,UPI,Delivered,,3.0
+ORD10097,09-07-2026,CUST1096, patna ,Grocery,Biscuits,3,62.86,25,Card,Cancelled,Website,
+ORD10098,17-01-2026,CUST1028,Muz.,Grocery,Tea Pack,3,288.98,5,Cash,Delivered,Store,6.0
+ORD10099,22-05-2026,CUST1016,Muz.,Electronics,Speaker,1,1002.52,5,,delivered,,1.0
+ORD10100,05-05-2026,CUST1101,Gaya,Electronics,Mouse,0,289.19,20,Card,Returned,Mobile App,4.0
+ORD10101,02-01-2026,CUST1019,Darbhanga,Clothing,Jeans,1,1672.39,5,UPI,delivered,Website,3.0
+ORD10102,02-05-2026,CUST1003,Darbhanga,Electronics,Mouse,2,544.98,5,,Cancelled,,2.0
+ORD10103,18-08-2026,CUST1066,Muzaffarpur,Electronics,Speaker,3,2191.62,5,upi,Delivered,,5.0
+ORD10104,01-02-2026,CUST1109, patna ,Grocery,Rice 5kg,-1,356.57,0,Net Banking,delivered,website,2.0
+ORD10105,17-03-2026,CUST1036,PATNA,Electronics,Mouse,1,695.18,20,upi,Delivered,website,7.0
+ORD10106,10-10-2026,CUST1028, patna ,Electronics,Headphones,3,1628.89,5,Net Banking,Delivered,website,7.0
+ORD10107,10-06-2026,CUST1086,Bhagalpur,Grocery,Rice 5kg,2,343.58,5,,Cancelled,Website,2.0
+ORD10108,10-08-2026,CUST1095,PATNA,Electronics,Headphones,1,2529.42,20,UPI,Returned,,6.0
+ORD10109,01-07-2026,CUST1097, patna ,Electronics,Speaker,4,3564.7,25,UPI,Delivered,,5.0
+ORD10110,23-10-2026,CUST1020,Muz.,Clothing,T-Shirt,2,463.03,0,Cash,Returned,Store,2.0
+ORD10111,08-08-2026,CUST1099,Patna,Clothing,Jeans,4,1796.19,25,,Delivered,Website,3.0
+ORD10112,23-06-2026,CUST1024,Darbhanga,Clothing,Shoes,1,2655.6,15,UPI,Delivered,Website,2.0
+ORD10113,03-08-2026,CUST1021,PATNA,Home,Water Bottle,2,286.98,10,upi,Returned,Website,1.0
+ORD10114,26-01-2026,CUST1035,Muz.,Home,Table Lamp,3,1292.91,15,upi,Cancelled,website,5.0
+ORD10115,26-06-2026,CUST1037,Muz.,Home,Mixer,2,3202.35,10,UPI,Delivered,website,1.0
+ORD10116,04-06-2026,CUST1099,Darbhanga,Electronics,Keyboard,5,2004.74,10,Cash,Delivered,Website,
+ORD10117,08-03-2026,CUST1091,Gaya,Grocery,Cooking Oil,2,175.04,25,Cash,Delivered,website,1.0
+ORD10118,24-08-2026,CUST1111,PATNA,Grocery,Rice 5kg,5,393.94,20,Net Banking,delivered,website,5.0
+ORD10119,11-01-2026,CUST1022,Muz.,Electronics,Speaker,5,3445.69,10,UPI,Cancelled,Website,4.0
+ORD10120,26-09-2026,CUST1112,Bhagalpur,Grocery,Biscuits,1,77.12,5,Cash,Delivered,Website,2.0
+ORD10121,29-06-2026,CUST1105,Darbhanga,Home,Bedsheet,3,825.28,5,Cash,Delivered,Mobile App,3.0
+ORD10122,10-09-2026,CUST1073,Muz.,Electronics,Keyboard,2,1830.38,20,,delivered,,6.0
+ORD10123,14-08-2026,CUST1057,Bhagalpur,Clothing,Jeans,1,2133.39,20,UPI,Delivered,,2.0
+ORD10124,20-08-2026,CUST1048,Bhagalpur,Clothing,Jacket,1,1268.56,0,upi,Returned,,7.0
+ORD10125,19-08-2026,CUST1074,Gaya,Grocery,Rice 5kg,5,330.38,15,upi,Delivered,Website,
+ORD10126,13-02-2026,CUST1023,Patna,Electronics,Mouse,2,522.07,15,Net Banking,Returned,,3.0
+ORD10127,25-05-2026,CUST1100,PATNA,Clothing,Shoes,2,3004.58,0,,delivered,Store,2.0
+ORD10128,13-10-2026,CUST1037,Bhagalpur,Clothing,T-Shirt,3,937.55,25,upi,Delivered,Store,2.0
+ORD10129,08-06-2026,CUST1090, patna ,Home,Bedsheet,5,632.11,25,UPI,Delivered,,7.0
+ORD10130,27-09-2026,CUST1086, patna ,Clothing,Jeans,1,1615.28,0,Cash,Delivered,Mobile App,4.0
+ORD10131,09-04-2026,CUST1018,Darbhanga,Clothing,Jacket,1,1270.08,0,upi,Returned,,1.0
+ORD10132,12-07-2026,CUST1024,Darbhanga,Clothing,Jeans,1,1998.13,0,Net Banking,Delivered,Mobile App,
+ORD10133,30-04-2026,CUST1040,Muz.,Clothing,Jacket,2,4163.91,5,Cash,delivered,,
+ORD10134,15-07-2026,CUST1054,Darbhanga,Grocery,Tea Pack,2,430.42,20,Card,Delivered,Website,
+ORD10135,22-09-2026,CUST1037,Muzaffarpur,Clothing,T-Shirt,4,974.96,10,Net Banking,Returned,Mobile App,7.0
+ORD10136,19-08-2026,CUST1120,Patna,Electronics,Keyboard,4,1271.28,15,upi,Delivered,Mobile App,7.0
+ORD10137,25-04-2026,CUST1120,Muzaffarpur,Electronics,Mouse,1,1290.93,25,Cash,Delivered,Mobile App,1.0
+ORD10138,13-03-2026,CUST1061,Muz.,Clothing,Jacket,3,3153.72,0,UPI,Delivered,Mobile App,3.0
+ORD10139,28-05-2026,CUST1016,Patna,Grocery,Rice 5kg,1,309.61,25,upi,Cancelled,Website,2.0
+ORD10140,21-09-2026,CUST1092,Darbhanga,Grocery,Rice 5kg,2,322.82,0,upi,Delivered,Mobile App,7.0
+ORD10141,26-09-2026,CUST1009,Patna,Home,Mixer,5,2683.72,15,UPI,delivered,website,6.0
+ORD10142,02-07-2026,CUST1045,Gaya,Clothing,T-Shirt,3,946.29,25,UPI,Returned,Store,3.0
+ORD10143,07-10-2026,CUST1083,Darbhanga,Electronics,Mouse,1,1279.5,25,Net Banking,delivered,website,3.0
+ORD10144,23-08-2026,CUST1026,Patna,Home,Mixer,1,4206.22,0,Cash,Delivered,,7.0
+ORD10145,19-01-2026,CUST1025,Bhagalpur,Grocery,Tea Pack,3,255.65,0,,Delivered,Store,2.0
+ORD10146,24-07-2026,CUST1115, patna ,Clothing,Jacket,3,2186.63,5,Net Banking,delivered,website,6.0
+ORD10147,06-08-2026,CUST1078,Darbhanga,Clothing,T-Shirt,1,768.2,10,UPI,Delivered,Store,5.0
+ORD10148,07-08-2026,CUST1057,PATNA,Clothing,Jacket,1,2564.95,25,Cash,Returned,website,5.0
+ORD10149,27-07-2026,CUST1103,Darbhanga,Electronics,Headphones,1,2881.97,5,upi,delivered,website,1.0
+ORD10150,01-05-2026,CUST1047,PATNA,Home,Mixer,3,2654.85,20,UPI,Returned,Mobile App,
+ORD10151,16-08-2026,CUST1074,Darbhanga,Clothing,Shoes,3,2541.33,15,Cash,delivered,Store,4.0
+ORD10152,06-04-2026,CUST1050,Muzaffarpur,Electronics,Headphones,2,1154.44,10,,Cancelled,Mobile App,5.0
+ORD10153,04-03-2026,CUST1010,Muz.,Grocery,Cooking Oil,1,125.9,25,Net Banking,Delivered,Store,6.0
+ORD10154,03-06-2026,CUST1092,Darbhanga,Electronics,Mouse,4,1231.81,20,Card,Delivered,Mobile App,3.0
+ORD10155,14-01-2026,CUST1074,PATNA,Home,Water Bottle,1,380.44,20,Card,Returned,Website,2.0
+ORD10156,03-09-2026,CUST1099, patna ,Clothing,Jacket,2,3881.69,0,Card,Delivered,Website,
+ORD10157,07-03-2026,CUST1100,Darbhanga,Grocery,Tea Pack,4,411.76,5,Net Banking,Returned,Website,2.0
+ORD10158,26-03-2026,CUST1120,Gaya,Home,Bedsheet,1,1022.84,20,,Delivered,Store,4.0
+ORD10159,05-06-2026,CUST1012,Darbhanga,Clothing,Jeans,2,1765.26,20,Card,Delivered,,6.0
+ORD10160,11-02-2026,CUST1083,Bhagalpur,Electronics,Headphones,1,2127.82,20,Net Banking,Returned,Website,
+ORD10161,05-09-2026,CUST1104, patna ,Clothing,Shoes,1,1822.05,0,,Delivered,Mobile App,
+ORD10162,26-08-2026,CUST1078,Darbhanga,Grocery,Biscuits,1,38.13,25,Cash,delivered,Store,7.0
+ORD10163,21-09-2026,CUST1041,Gaya,Home,Bedsheet,2,1239.65,10,Net Banking,Delivered,Mobile App,
+ORD10164,16-07-2026,CUST1054,Gaya,Electronics,Mouse,4,1451.49,5,Cash,Returned,Store,4.0
+ORD10165,21-09-2026,CUST1113,Bhagalpur,Home,Water Bottle,2,398.42,0,Net Banking,Returned,website,4.0
+ORD10166,25-01-2026,CUST1064,Muz.,Home,Bedsheet,1,914.35,0,UPI,Cancelled,Mobile App,5.0
+ORD10167,07-07-2026,CUST1007,Gaya,Clothing,Jacket,1,2268.83,10,UPI,Cancelled,,
+ORD10168,07-03-2026,CUST1051,PATNA,Clothing,T-Shirt,5,1005.15,10,upi,Delivered,Mobile App,4.0
+ORD10169,24-01-2026,CUST1092,PATNA,Grocery,Rice 5kg,1,450.99,20,Net Banking,Delivered,,3.0
+ORD10170,25-03-2026,CUST1079,Bhagalpur,Clothing,Shoes,2,2740.55,20,upi,Returned,website,5.0
+ORD10171,08-07-2026,CUST1015, patna ,Grocery,Rice 5kg,1,395.93,25,,delivered,Website,
+ORD10172,27-01-2026,CUST1022, patna ,Clothing,Jeans,2,966.0,25,Card,Delivered,,2.0
+ORD10173,14-08-2026,CUST1020, patna ,Home,Mixer,1,3823.9,15,upi,Returned,website,1.0
+ORD10174,15-10-2026,CUST1085,Muz.,Home,Table Lamp,1,1088.22,10,Card,Cancelled,,6.0
+ORD10175,05-09-2026,CUST1032,Bhagalpur,Clothing,Shoes,1,2630.07,5,Cash,Delivered,Mobile App,
+ORD10176,28-06-2026,CUST1120,Bhagalpur,Clothing,Jacket,2,2007.26,20,,Returned,website,7.0
+ORD10177,29-05-2026,CUST1092,Muzaffarpur,Clothing,Jeans,1,1323.45,15,,Delivered,website,4.0
+ORD10178,15-10-2026,CUST1018,Muzaffarpur,Home,Bedsheet,3,1508.22,20,Card,Delivered,Website,4.0
+ORD10179,21-02-2026,CUST1092,Muz.,Home,Mixer,2,1582.07,5,UPI,Returned,Mobile App,7.0
+ORD10180,13-04-2026,CUST1037,PATNA,Grocery,Biscuits,3,35.69,0,UPI,delivered,,4.0
+ORD10181,02-08-2026,CUST1023,Patna,Electronics,Keyboard,4,2494.06,15,Net Banking,Delivered,Store,1.0
+ORD10182,18-10-2026,CUST1119,PATNA,Electronics,Mouse,2,569.93,25,upi,Returned,website,3.0
+ORD10183,09-04-2026,CUST1043,Darbhanga,Grocery,Tea Pack,4,397.83,25,Cash,delivered,Mobile App,1.0
+ORD10184,18-10-2026,CUST1025,Darbhanga,Clothing,Shoes,3,2793.96,25,Net Banking,Cancelled,,6.0
+ORD10185,18-02-2026,CUST1018,Muz.,Electronics,Speaker,1,1767.89,5,UPI,Delivered,website,4.0
+ORD10186,18-06-2026,CUST1093,Patna,Grocery,Tea Pack,1,219.39,10,,Delivered,Website,2.0
+ORD10187,23-03-2026,CUST1065,Bhagalpur,Grocery,Tea Pack,2,382.31,25,Cash,Delivered,,4.0
+ORD10188,02-09-2026,CUST1096,PATNA,Home,Table Lamp,1,923.77,20,Net Banking,Returned,Mobile App,4.0
+ORD10189,28-09-2026,CUST1010,Muzaffarpur,Electronics,Speaker,3,903.8,20,upi,Delivered,,3.0
+ORD10190,24-09-2026,CUST1088,Gaya,Home,Bedsheet,2,1690.45,15,UPI,Returned,website,1.0
+ORD10191,20-09-2026,CUST1073,Patna,Grocery,Cooking Oil,2,183.82,25,Cash,delivered,Website,7.0
+ORD10192,22-04-2026,CUST1006, patna ,Clothing,T-Shirt,2,577.3,0,upi,Delivered,Website,
+ORD10193,29-07-2026,CUST1018, patna ,Electronics,Mouse,1,686.8,15,Net Banking,Cancelled,website,2.0
+ORD10194,02-03-2026,CUST1069, patna ,Home,Bedsheet,1,1351.92,25,Card,Delivered,Website,5.0
+ORD10195,30-09-2026,CUST1030,Gaya,Grocery,Biscuits,2,51.46,5,Cash,Delivered,Website,1.0
+ORD10196,04-05-2026,CUST1013,Patna,Grocery,Rice 5kg,1,361.61,25,,Delivered,Mobile App,1.0
+ORD10197,30-04-2026,CUST1097,Patna,Grocery,Biscuits,2,22.61,10,Card,delivered,,6.0
+ORD10198,04-06-2026,CUST1085,Gaya,Clothing,Jeans,4,1444.41,10,UPI,Returned,,3.0
+ORD10199,25-01-2026,CUST1083, patna ,Grocery,Biscuits,5,80.72,10,,Cancelled,website,3.0
+ORD10200,05-04-2026,CUST1061,Gaya,Clothing,Jacket,3,,10,,Delivered,website,
+ORD10201,13-10-2026,CUST1050,Gaya,Grocery,Biscuits,2,32.95,10,,Delivered,website,6.0
+ORD10202,27-01-2026,CUST1087,Patna,Electronics,Keyboard,1,2234.6,5,upi,delivered,,4.0
+ORD10203,20-06-2026,CUST1117,Patna,Grocery,Cooking Oil,1,131.77,5,,Delivered,website,4.0
+ORD10204,03-05-2026,CUST1100,Bhagalpur,Home,Water Bottle,2,328.4,20,,Delivered,Store,5.0
+ORD10205,27-08-2026,CUST1093,Muz.,Clothing,Jacket,1,3665.7,10,Card,Delivered,Store,7.0
+ORD10206,16-03-2026,CUST1071, patna ,Electronics,Keyboard,1,1019.9,5,Cash,Delivered,website,4.0
+ORD10207,12-05-2026,CUST1063,Muz.,Grocery,Tea Pack,3,295.12,25,Cash,Delivered,Mobile App,
+ORD10208,26-09-2026,CUST1109,Muzaffarpur,Home,Mixer,1,4791.71,25,UPI,Delivered,website,3.0
+ORD10209,19-03-2026,CUST1065,Muz.,Home,Mixer,1,2618.16,20,,delivered,,
+ORD10210,04-01-2026,CUST1053,,Grocery,Rice 5kg,2,254.18,25,Cash,Returned,Store,1.0
+ORD10211,24-02-2026,CUST1068,,Grocery,Cooking Oil,5,136.15,20,upi,Delivered,Store,5.0
+ORD10212,11-07-2026,CUST1059,Gaya,Grocery,Rice 5kg,5,,5,Cash,delivered,Website,
+ORD10213,14-07-2026,CUST1061,Patna,Electronics,Speaker,2,2801.27,25,Card,Delivered,website,7.0
+ORD10214,28-09-2026,CUST1030,Gaya,Clothing,T-Shirt,5,1106.21,25,upi,Cancelled,Store,1.0
+ORD10215,06-10-2026,CUST1005,Darbhanga,Electronics,Mouse,2,1407.4,10,UPI,Delivered,,3.0
+ORD10216,03-06-2026,CUST1031, patna ,Grocery,Rice 5kg,1,419.26,20,Cash,Cancelled,Mobile App,2.0
+ORD10217,20-02-2026,CUST1108,Muzaffarpur,Clothing,T-Shirt,2,573.56,20,upi,Cancelled,Store,1.0
+ORD10218,09-09-2026,CUST1071, patna ,Clothing,Jacket,1,2511.47,25,upi,delivered,website,2.0
+ORD10219,07-02-2026,CUST1020, patna ,Clothing,Jeans,1,1981.02,25,,delivered,website,6.0
+ORD10220,16-02-2026,CUST1040,Muz.,Clothing,T-Shirt,1,591.92,10,UPI,Delivered,Website,3.0
+ORD10221,13-10-2026,CUST1053,Muzaffarpur,Grocery,Biscuits,2,12.36,10,upi,Delivered,,6.0
+ORD10222,30-05-2026,CUST1100,Muzaffarpur,Grocery,Rice 5kg,2,431.21,20,Card,Returned,,3.0
+ORD10223,13-03-2026,CUST1035,Muz.,Grocery,Cooking Oil,1,121.89,5,Net Banking,Delivered,website,5.0
+ORD10224,04-07-2026,CUST1032,Muz.,Grocery,Rice 5kg,1,398.45,5,Net Banking,Delivered,Mobile App,5.0
+ORD10225,20-06-2026,CUST1049,PATNA,Electronics,Speaker,4,2152.74,15,,Returned,Mobile App,5.0
+ORD10226,03-09-2026,CUST1051,PATNA,Clothing,Jeans,1,1224.61,25,,Cancelled,,4.0
+ORD10227,24-05-2026,CUST1051,PATNA,Clothing,Jacket,4,1398.61,20,Card,Returned,,3.0
+ORD10228,18-04-2026,CUST1038,Muzaffarpur,Electronics,Speaker,2,3402.59,15,,Cancelled,Mobile App,5.0
+ORD10229,20-03-2026,CUST1102, patna ,Home,Bedsheet,3,533.14,20,Net Banking,Returned,website,7.0
+ORD10230,02-10-2026,CUST1118,Muzaffarpur,Electronics,Mouse,2,342.18,5,,delivered,Store,3.0
+ORD10231,19-06-2026,CUST1056,Muzaffarpur,Electronics,Speaker,5,734.81,10,Card,Returned,,4.0
+ORD10232,20-07-2026,CUST1087,Darbhanga,Grocery,Tea Pack,2,251.09,0,Net Banking,Delivered,Store,7.0
+ORD10233,14-03-2026,CUST1044,Muz.,Electronics,Headphones,1,2460.67,20,Net Banking,Delivered,website,2.0
+ORD10234,13-06-2026,CUST1006,Muzaffarpur,Grocery,Biscuits,1,12.03,10,,Delivered,Mobile App,4.0
+ORD10235,19-06-2026,CUST1060,Gaya,Home,Table Lamp,2,1496.63,25,Card,Delivered,website,7.0
+ORD10236,19-08-2026,CUST1050,Patna,Electronics,Keyboard,2,1879.94,5,Cash,delivered,Website,2.0
+ORD10237,16-06-2026,CUST1015,Bhagalpur,Home,Bedsheet,1,1607.26,15,upi,delivered,Store,7.0
+ORD10238,28-06-2026,CUST1059,Darbhanga,Grocery,Rice 5kg,1,453.43,25,Cash,Returned,,2.0
+ORD10239,02-03-2026,CUST1015,Darbhanga,Home,Bedsheet,1,1071.95,5,upi,Cancelled,website,3.0
+ORD10240,06-04-2026,CUST1069,Darbhanga,Grocery,Biscuits,2,59.94,15,Cash,Delivered,Mobile App,6.0
+ORD10241,03-07-2026,CUST1063,Darbhanga,Grocery,Rice 5kg,5,298.78,15,upi,Returned,website,7.0
+ORD10242,16-08-2026,CUST1011,Patna,Grocery,Biscuits,2,81.63,5,Cash,Delivered,Store,4.0
+ORD10243,23-08-2026,CUST1099,Muz.,Clothing,Jeans,2,1689.51,0,upi,Delivered,Store,6.0
+ORD10244,07-10-2026,CUST1055,Muzaffarpur,Electronics,Speaker,1,3128.76,25,Card,Delivered,Website,
+ORD10245,14-02-2026,CUST1016,Gaya,Clothing,Shoes,2,1550.62,25,upi,delivered,Store,7.0
+ORD10246,16-04-2026,CUST1104,Patna,Home,Table Lamp,4,1155.11,20,Cash,Returned,,3.0
+ORD10247,29-05-2026,CUST1110,Muzaffarpur,Clothing,Shoes,2,1320.33,15,UPI,Delivered,Mobile App,3.0
+ORD10248,14-06-2026,CUST1098, patna ,Home,Table Lamp,4,1034.19,20,,Delivered,website,
+ORD10249,17-02-2026,CUST1096,Bhagalpur,Grocery,Rice 5kg,2,423.68,10,Net Banking,Cancelled,Store,1.0
+ORD10250,03-07-2026,CUST1102, patna ,Electronics,Speaker,4,1418.84,15,,Cancelled,Store,6.0
+ORD10251,08-10-2026,CUST1073,Muz.,Clothing,Shoes,2,3343.74,25,UPI,Delivered,Website,
+ORD10252,22-03-2026,CUST1001, patna ,Electronics,Headphones,2,1005.8,25,Card,delivered,Store,3.0
+ORD10253,04-07-2026,CUST1048,Darbhanga,Clothing,T-Shirt,1,299.2,25,Cash,delivered,Mobile App,7.0
+ORD10254,01-01-2026,CUST1010,Darbhanga,Electronics,Headphones,1,1984.2,20,,Cancelled,Website,1.0
+ORD10255,05-08-2026,CUST1062,Muzaffarpur,Clothing,T-Shirt,3,467.5,0,,Delivered,Website,6.0
+ORD10256,12-03-2026,CUST1105,Darbhanga,Clothing,Shoes,2,2888.89,25,Card,Delivered,,1.0
+ORD10257,29-06-2026,CUST1081,Darbhanga,Home,Water Bottle,3,651.94,20,,Cancelled,Mobile App,2.0
+ORD10258,05-03-2026,CUST1050,PATNA,Electronics,Keyboard,2,2422.82,10,Card,Delivered,Store,2.0
+ORD10259,14-01-2026,CUST1085,Bhagalpur,Home,Bedsheet,4,769.8,20,upi,Delivered,website,5.0
+ORD10260,11-09-2026,CUST1031,Muz.,Electronics,Keyboard,2,1739.97,0,upi,Delivered,Store,6.0
+ORD10261,19-10-2026,CUST1070,Darbhanga,Home,Water Bottle,2,557.64,0,UPI,Returned,Website,1.0
+ORD10262,21-01-2026,CUST1102, patna ,Clothing,Jeans,5,1611.9,25,,Returned,website,7.0
+ORD10263,02-10-2026,CUST1020,Bhagalpur,Grocery,Rice 5kg,2,270.9,0,upi,Delivered,Mobile App,6.0
+ORD10264,08-06-2026,CUST1094,Gaya,Grocery,Rice 5kg,3,264.48,0,Net Banking,Delivered,website,1.0
+ORD10265,03-03-2026,CUST1018,Patna,Clothing,Jeans,1,994.9,10,upi,Returned,Store,3.0
+ORD10266,18-05-2026,CUST1016,Patna,Clothing,Jeans,3,1303.02,15,Cash,Returned,Website,5.0
+ORD10267,22-08-2026,CUST1008,Muz.,Electronics,Speaker,2,3535.89,5,Cash,Delivered,Store,2.0
+ORD10268,18-09-2026,CUST1110,Patna,Electronics,Keyboard,1,913.56,15,Cash,Cancelled,Mobile App,3.0
+ORD10269,25-04-2026,CUST1054,PATNA,Electronics,Speaker,1,1595.15,0,upi,Delivered,Website,1.0
+ORD10270,22-09-2026,CUST1052,Muzaffarpur,Home,Table Lamp,0,1615.49,10,Cash,Delivered,Website,
+ORD10271,13-04-2026,CUST1101,Bhagalpur,Electronics,Mouse,1,1161.45,5,Net Banking,Delivered,,
+ORD10272,19-03-2026,CUST1053,Patna,Home,Table Lamp,1,649.5,10,,delivered,Website,6.0
+ORD10273,07-06-2026,CUST1068,Gaya,Electronics,Speaker,1,2085.39,0,Card,delivered,Store,2.0
+ORD10274,24-09-2026,CUST1115,PATNA,Electronics,Keyboard,2,1362.76,25,UPI,Returned,Website,3.0
+ORD10275,18-10-2026,CUST1085,Darbhanga,Grocery,Rice 5kg,1,309.19,10,Cash,Cancelled,Store,6.0
+ORD10276,30-04-2026,CUST1026,Darbhanga,Grocery,Tea Pack,1,416.38,20,UPI,Delivered,Website,3.0
+ORD10277,10-06-2026,CUST1069,PATNA,Grocery,Biscuits,2,96.82,5,Net Banking,Delivered,website,5.0
+ORD10278,22-03-2026,CUST1039,Patna,Electronics,Headphones,4,1037.55,10,Card,Delivered,Mobile App,6.0
+ORD10279,03-06-2026,CUST1023,Patna,Grocery,Rice 5kg,1,488.02,15,upi,delivered,,4.0
+ORD10280,22-02-2026,CUST1018,Muzaffarpur,Electronics,Speaker,4,739.46,5,Card,Delivered,website,6.0
+ORD10281,08-02-2026,CUST1009,,Electronics,Mouse,1,1373.24,15,Card,Delivered,Store,2.0
+ORD10282,26-01-2026,CUST1074, patna ,Electronics,Speaker,1,3411.56,15,Net Banking,Delivered,website,7.0
+ORD10283,20-04-2026,CUST1036,Bhagalpur,Home,Bedsheet,5,1202.82,5,UPI,Returned,,4.0
+ORD10284,30-07-2026,CUST1062,Patna,Clothing,Jacket,4,1307.03,15,Card,Cancelled,Mobile App,4.0
+ORD10285,03-07-2026,CUST1101,Muz.,Electronics,Speaker,2,1835.31,20,upi,Delivered,website,5.0
+ORD10286,13-06-2026,CUST1004,Bhagalpur,Home,Mixer,2,,15,upi,Delivered,,4.0
+ORD10287,07-05-2026,CUST1035,Patna,Home,Mixer,3,4103.39,5,upi,Cancelled,Store,3.0
+ORD10288,12-06-2026,CUST1090,PATNA,Home,Table Lamp,4,1670.97,0,,delivered,Store,3.0
+ORD10289,05-10-2026,CUST1063,Patna,Home,Water Bottle,1,154.15,5,upi,Delivered,Website,
+ORD10290,14-04-2026,CUST1044,Darbhanga,Electronics,Mouse,4,1394.42,10,UPI,Delivered,Mobile App,3.0
+ORD10291,07-02-2026,CUST1085, patna ,Electronics,Mouse,2,961.82,10,Cash,Delivered,Mobile App,3.0
+ORD10292,12-06-2026,CUST1072,PATNA,Grocery,Biscuits,1,30.09,20,Card,Cancelled,Store,5.0
+ORD10293,01-01-2026,CUST1074, patna ,Home,Table Lamp,5,1576.14,20,UPI,Delivered,,6.0
+ORD10294,12-09-2026,CUST1096,Muzaffarpur,Home,Mixer,1,2104.38,10,Card,delivered,Website,6.0
+ORD10295,16-05-2026,CUST1089,Muzaffarpur,Grocery,Rice 5kg,1,337.62,0,,Delivered,Website,7.0
+ORD10296,27-03-2026,CUST1064, patna ,Grocery,Biscuits,4,41.61,15,UPI,Cancelled,,4.0
+ORD10297,07-02-2026,CUST1005,Bhagalpur,Home,Water Bottle,3,112.05,10,UPI,Delivered,Store,3.0
+ORD10298,08-02-2026,CUST1115,Muzaffarpur,Grocery,Cooking Oil,2,150.69,20,Net Banking,delivered,Website,7.0
+ORD10299,22-03-2026,CUST1043,Gaya,Home,Water Bottle,1,684.64,15,,Returned,,5.0
+ORD10300,02-05-2026,CUST1051,Muz.,Clothing,Shoes,1,1376.13,10,UPI,Cancelled,Website,5.0
+ORD10301,19-02-2026,CUST1022,Bhagalpur,Grocery,Cooking Oil,1,246.56,15,UPI,Delivered,website,
+ORD10302,16-02-2026,CUST1050,Darbhanga,Grocery,Tea Pack,3,260.99,15,Cash,Delivered,website,1.0
+ORD10303,27-08-2026,CUST1108,Bhagalpur,Clothing,Jacket,1,2974.86,5,,delivered,Website,2.0
+ORD10304,27-04-2026,CUST1108, patna ,Clothing,Jacket,2,3864.42,15,upi,delivered,website,4.0
+ORD10305,10-02-2026,CUST1110,Patna,Grocery,Tea Pack,2,310.8,20,upi,delivered,,3.0
+ORD10306,30-03-2026,CUST1022,Gaya,Electronics,Speaker,5,3367.92,5,UPI,Cancelled,Website,7.0
+ORD10307,13-05-2026,CUST1094,Muzaffarpur,Home,Table Lamp,1,430.54,20,Net Banking,Returned,Store,5.0
+ORD10308,28-10-2026,CUST1054,Muzaffarpur,Grocery,Rice 5kg,2,353.61,5,upi,Returned,,2.0
+ORD10309,27-05-2026,CUST1113,PATNA,Electronics,Headphones,4,2694.73,10,Net Banking,delivered,website,
+ORD10310,22-05-2026,CUST1080, patna ,Electronics,Keyboard,2,481.44,10,,Delivered,Website,
+ORD10311,11-01-2026,CUST1102,Bhagalpur,Clothing,Shoes,1,1863.94,15,,delivered,Website,4.0
+ORD10312,15-08-2026,CUST1042,Bhagalpur,Home,Bedsheet,3,1711.84,20,,Delivered,Mobile App,
+ORD10313,06-09-2026,CUST1112,PATNA,Home,Water Bottle,3,592.61,20,Card,Delivered,Store,7.0
+ORD10314,30-03-2026,CUST1107,Gaya,Home,Mixer,1,4380.51,5,UPI,Cancelled,Website,6.0
+ORD10315,08-07-2026,CUST1065, patna ,Home,Bedsheet,4,1543.74,0,,Delivered,Mobile App,6.0
+ORD10316,01-04-2026,CUST1061,PATNA,Grocery,Biscuits,5,40.98,10,,delivered,Website,5.0
+ORD10317,26-01-2026,CUST1074,Gaya,Electronics,Speaker,1,3528.47,25,Card,delivered,Mobile App,5.0
+ORD10318,05-01-2026,CUST1017,Darbhanga,Grocery,Rice 5kg,2,400.29,0,Card,Delivered,,5.0
+ORD10319,12-07-2026,CUST1059,Bhagalpur,Clothing,Jacket,4,1763.73,10,,Returned,,7.0
+ORD10320,19-09-2026,CUST1108,PATNA,Electronics,Headphones,-1,1903.64,20,upi,Delivered,Store,2.0
+ORD10321,22-06-2026,CUST1082,PATNA,Grocery,Rice 5kg,0,465.37,10,,delivered,Store,4.0
+ORD10322,30-01-2026,CUST1103, patna ,Home,Table Lamp,4,1290.8,25,Card,delivered,Website,
+ORD10323,03-08-2026,CUST1095,Patna,Clothing,Shoes,2,2707.37,20,Card,Delivered,Mobile App,
+ORD10324,29-03-2026,CUST1113,Darbhanga,Clothing,Shoes,4,1810.73,15,Card,delivered,Store,3.0
+ORD10325,24-04-2026,CUST1096,Bhagalpur,Clothing,T-Shirt,1,649.45,10,Cash,Delivered,,
+ORD10326,29-08-2026,CUST1082,Muzaffarpur,Grocery,Rice 5kg,1,368.05,5,upi,Delivered,website,5.0
+ORD10327,19-03-2026,CUST1026,PATNA,Grocery,Rice 5kg,1,352.3,20,Net Banking,Delivered,Store,3.0
+ORD10328,20-06-2026,CUST1023,PATNA,Electronics,Speaker,2,2793.85,0,Net Banking,Delivered,Mobile App,3.0
+ORD10329,15-02-2026,CUST1056, patna ,Home,Water Bottle,1,342.04,15,Net Banking,Delivered,Website,4.0
+ORD10330,14-06-2026,CUST1068,,Clothing,T-Shirt,3,267.02,0,,delivered,Mobile App,4.0
+ORD10331,08-03-2026,CUST1065,Bhagalpur,Clothing,Shoes,1,1417.76,0,Cash,Delivered,website,6.0
+ORD10332,25-06-2026,CUST1063,PATNA,Grocery,Cooking Oil,-1,212.52,5,Net Banking,Delivered,Mobile App,4.0
+ORD10333,12-01-2026,CUST1022,Muzaffarpur,Home,Table Lamp,2,849.89,25,UPI,Cancelled,Store,1.0
+ORD10334,11-01-2026,CUST1015, patna ,Electronics,Headphones,1,1610.79,0,upi,Delivered,website,3.0
+ORD10335,04-06-2026,CUST1013,Bhagalpur,Home,Mixer,2,3566.63,25,Card,Cancelled,Website,2.0
+ORD10336,24-02-2026,CUST1078,Gaya,Clothing,T-Shirt,2,989.06,20,Card,Delivered,website,5.0
+ORD10337,08-10-2026,CUST1027,Muz.,Home,Mixer,2,2456.29,0,UPI,delivered,Website,2.0
+ORD10338,16-02-2026,CUST1010,Muzaffarpur,Grocery,Cooking Oil,3,235.72,25,Card,Cancelled,Store,5.0
+ORD10339,21-02-2026,CUST1112,Patna,Grocery,Rice 5kg,4,463.06,10,,Delivered,website,2.0
+ORD10340,05-01-2026,CUST1085,Darbhanga,Electronics,Headphones,4,1321.65,15,upi,Delivered,Website,6.0
+ORD10341,28-02-2026,CUST1059,Bhagalpur,Clothing,Jeans,2,2204.28,25,Net Banking,Cancelled,Mobile App,2.0
+ORD10342,23-03-2026,CUST1117,Muz.,Home,Mixer,1,4248.61,25,Net Banking,Delivered,,7.0
+ORD10343,08-03-2026,CUST1063,Muzaffarpur,Clothing,T-Shirt,2,1093.21,15,UPI,Delivered,Store,6.0
+ORD10344,23-06-2026,CUST1089,Muzaffarpur,Electronics,Keyboard,2,1308.98,25,Card,Cancelled,Store,7.0
+ORD10345,06-01-2026,CUST1021,Muz.,Home,Mixer,3,4437.11,5,UPI,Cancelled,Store,4.0
+ORD10346,26-01-2026,CUST1071, patna ,Clothing,Shoes,2,2150.16,5,UPI,Cancelled,website,
+ORD10347,17-08-2026,CUST1064,Patna,Electronics,Speaker,1,1038.72,15,UPI,Returned,,1.0
+ORD10348,18-09-2026,CUST1084,Muz.,Electronics,Mouse,2,1435.46,10,UPI,Delivered,website,6.0
+ORD10349,20-08-2026,CUST1098,Gaya,Grocery,Tea Pack,1,120.83,10,,Delivered,,6.0
+ORD10350,26-03-2026,CUST1106, patna ,Electronics,Headphones,2,767.4,20,Card,Delivered,Website,7.0
+ORD10351,08-04-2026,CUST1014, patna ,Home,Water Bottle,3,127.9,25,,Returned,Website,
+ORD10352,13-09-2026,CUST1095,Patna,Grocery,Cooking Oil,1,182.98,15,upi,Cancelled,,3.0
+ORD10353,23-02-2026,CUST1077,PATNA,Home,Table Lamp,2,1056.17,15,Net Banking,Returned,Mobile App,5.0
+ORD10354,31-05-2026,CUST1018,Darbhanga,Grocery,Tea Pack,2,276.84,25,,Returned,Store,6.0
+ORD10355,18-04-2026,CUST1038,PATNA,Home,Table Lamp,2,1681.79,5,,delivered,Mobile App,6.0
+ORD10356,15-10-2026,CUST1074, patna ,Electronics,Mouse,2,1076.52,20,Cash,Cancelled,Website,2.0
+ORD10357,16-03-2026,CUST1008,Gaya,Electronics,Speaker,1,1581.03,5,Cash,delivered,Store,3.0
+ORD10358,15-04-2026,CUST1005,PATNA,Electronics,Mouse,3,1258.23,0,upi,delivered,,4.0
+ORD10359,19-09-2026,CUST1103,Bhagalpur,Grocery,Cooking Oil,3,203.94,0,Net Banking,Cancelled,website,6.0
+ORD10360,09-05-2026,CUST1112,Muz.,Electronics,Headphones,1,2574.96,25,,delivered,Store,
+ORD10361,18-08-2026,CUST1088,Muzaffarpur,Home,Bedsheet,1,736.56,5,,Returned,Website,7.0
+ORD10362,23-05-2026,CUST1017,Darbhanga,Electronics,Speaker,2,2627.15,10,UPI,Delivered,website,3.0
+ORD10363,15-06-2026,CUST1100,Bhagalpur,Electronics,Keyboard,2,1430.16,20,upi,Delivered,Website,6.0
+ORD10364,24-09-2026,CUST1065,Darbhanga,Home,Table Lamp,1,923.9,20,Net Banking,Delivered,Store,
+ORD10365,19-06-2026,CUST1028,Muz.,Home,Bedsheet,1,2193.94,25,UPI,Delivered,Store,
+ORD10366,21-01-2026,CUST1042, patna ,Home,Table Lamp,3,1673.9,0,Net Banking,Delivered,,5.0
+ORD10367,21-09-2026,CUST1058,Muz.,Electronics,Mouse,4,257.01,25,Card,Delivered,,2.0
+ORD10368,03-10-2026,CUST1081,Muzaffarpur,Electronics,Keyboard,2,842.64,25,Card,delivered,website,2.0
+ORD10369,06-02-2026,CUST1020,Patna,Home,Water Bottle,3,375.54,10,UPI,Delivered,Website,
+ORD10370,13-10-2026,CUST1106,Gaya,Home,Bedsheet,1,2039.78,15,Net Banking,Cancelled,website,7.0
+ORD10371,19-07-2026,CUST1069,Patna,Clothing,T-Shirt,3,859.35,20,UPI,delivered,,1.0
+ORD10372,15-09-2026,CUST1101,Bhagalpur,Electronics,Mouse,1,988.54,10,Net Banking,Cancelled,website,1.0
+ORD10373,01-10-2026,CUST1096, patna ,Grocery,Cooking Oil,1,219.52,20,Cash,delivered,Mobile App,5.0
+ORD10374,11-10-2026,CUST1019,Muzaffarpur,Clothing,T-Shirt,4,289.68,20,upi,Cancelled,,2.0
+ORD10375,26-06-2026,CUST1116,Darbhanga,Clothing,Jeans,1,989.72,5,upi,Delivered,Mobile App,2.0
+ORD10376,09-10-2026,CUST1071,Muzaffarpur,Home,Mixer,2,2304.48,0,Cash,Delivered,Mobile App,
+ORD10377,07-03-2026,CUST1031,Muzaffarpur,Clothing,Shoes,3,1783.93,0,Card,Delivered,website,
+ORD10378,27-10-2026,CUST1073,PATNA,Clothing,Shoes,1,3403.87,15,,Delivered,Store,4.0
+ORD10379,22-05-2026,CUST1018,PATNA,Home,Water Bottle,4,626.73,15,Net Banking,Delivered,Store,
+ORD10380,11-02-2026,CUST1110,Darbhanga,Electronics,Keyboard,4,2271.72,5,Cash,delivered,Website,2.0
+ORD10381,25-10-2026,CUST1099,Gaya,Electronics,Headphones,2,2765.76,20,Cash,Returned,,
+ORD10382,20-07-2026,CUST1099,Bhagalpur,Home,Bedsheet,1,640.99,20,upi,Delivered,website,6.0
+ORD10383,26-03-2026,CUST1018,Muz.,Electronics,Keyboard,3,734.37,20,upi,delivered,Mobile App,
+ORD10384,23-04-2026,CUST1030,Muzaffarpur,Clothing,T-Shirt,3,501.14,5,UPI,delivered,Mobile App,6.0
+ORD10385,21-08-2026,CUST1006,PATNA,Grocery,Biscuits,4,19.29,20,,Delivered,Store,3.0
+ORD10386,07-07-2026,CUST1115,Muzaffarpur,Grocery,Biscuits,2,56.5,15,Card,Returned,website,6.0
+ORD10387,04-09-2026,CUST1001,Darbhanga,Clothing,Jacket,4,2539.65,5,UPI,Returned,Store,4.0
+ORD10388,22-03-2026,CUST1092,Muzaffarpur,Home,Table Lamp,1,1291.66,15,Cash,delivered,Website,
+ORD10389,18-04-2026,CUST1083, patna ,Grocery,Biscuits,2,12.02,0,Card,Returned,,3.0
+ORD10390,21-10-2026,CUST1022,Bhagalpur,Home,Mixer,1,4705.3,20,Net Banking,Returned,,1.0
+ORD10391,21-04-2026,CUST1061,Muz.,Clothing,T-Shirt,2,412.04,15,upi,Delivered,,3.0
+ORD10392,25-06-2026,CUST1077,Muzaffarpur,Clothing,Jeans,5,1113.66,15,Card,Delivered,Website,4.0
+ORD10393,19-02-2026,CUST1116,Patna,Grocery,Cooking Oil,1,231.66,20,upi,Delivered,Website,
+ORD10394,09-08-2026,CUST1048,Patna,Home,Mixer,2,3851.04,15,Card,Cancelled,website,
+ORD10395,10-03-2026,CUST1099,Gaya,Electronics,Speaker,1,3703.28,0,Cash,Returned,,7.0
+ORD10396,03-01-2026,CUST1102,Patna,Clothing,Jeans,3,1740.38,0,upi,Delivered,website,4.0
+ORD10397,05-07-2026,CUST1055,Bhagalpur,Clothing,Jacket,1,1914.56,20,Net Banking,Returned,Store,5.0
+ORD10398,31-07-2026,CUST1072,Muz.,Grocery,Cooking Oil,2,126.81,20,upi,Cancelled,Store,5.0
+ORD10399,12-03-2026,CUST1085,Muzaffarpur,Clothing,Jacket,4,3617.35,15,,Delivered,Website,4.0
+ORD10400,09-10-2026,CUST1088,Patna,Grocery,Tea Pack,2,181.08,25,UPI,Delivered,Mobile App,
+ORD10016,22-09-2026,CUST1032,Gaya,Clothing,Jacket,2,1224.09,0,upi,Returned,Mobile App,4.0
+ORD10079,24-06-2026,CUST1065,Bhagalpur,Clothing,Jacket,5,3871.92,10,,Delivered,,
+ORD10144,23-08-2026,CUST1026,Patna,Home,Mixer,1,4206.22,0,Cash,Delivered,,7.0
+ORD10221,13-10-2026,CUST1053,Muzaffarpur,Grocery,Biscuits,2,12.36,10,upi,Delivered,,6.0
+ORD10302,16-02-2026,CUST1050,Darbhanga,Grocery,Tea Pack,3,260.99,15,Cash,Delivered,website,1.0
